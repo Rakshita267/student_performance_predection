@@ -1,0 +1,40 @@
+STUDENT PERFORMANCE PREDICTION SYSTEM – PROJECT OUTLINE
+
+1. Introduction
+The Student Performance Prediction System is a machine-learning demonstration application. It uses selected academic and study-habit indicators to estimate a possible final examination score.
+
+2. Problem Statement
+It can be difficult to explore how different academic indicators relate to a possible examination score. This project demonstrates how a regression model can analyse example data and produce an estimated score.
+
+3. Objectives
+- Build a simple web application for entering student indicators.
+- Prepare and load a structured dataset.
+- Train a Random Forest Regression model.
+- Display an estimated score and basic evaluation metrics.
+- Demonstrate how machine learning can be integrated into a web application.
+
+4. Methodology
+- Load the CSV dataset.
+- Select study hours, attendance, previous score, completed assignments, and sleep hours as input features.
+- Use final_score as the target.
+- Split the data into training and testing subsets.
+- Train a Random Forest Regressor.
+- Evaluate it using Mean Absolute Error and R-squared.
+- Accept user inputs through Streamlit and display the model estimate.
+
+5. Software Requirements
+- Python 3.10 or later
+- Streamlit
+- Pandas
+- NumPy
+- Scikit-learn
+- Web browser
+
+6. Conclusion
+The project demonstrates a complete beginner-level machine-learning workflow, from dataset preparation and model training to interactive prediction. The included dataset is synthetic and the output is intended only for educational demonstration. Real-world use would require an appropriate, representative, ethically collected dataset and careful validation.
+
+7. References
+- Python documentation: https://docs.python.org/3/
+- Streamlit documentation: https://docs.streamlit.io/
+- Scikit-learn documentation: https://scikit-learn.org/stable/
+- Pandas documentation: https://pandas.pydata.org/docs/
